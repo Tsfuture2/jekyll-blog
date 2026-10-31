@@ -1,0 +1,7 @@
+title: "Leuven Study Notes"
+description: "KU Leuvenでの学び、IELTS対策、起業の記録。"
+baseurl: "/jekyll-blog"
+url: "https://tsfuture2.github.io"
+lang: "ja"
+markdown: kramdown
+permalink: /:year/:month/:day/:title/
